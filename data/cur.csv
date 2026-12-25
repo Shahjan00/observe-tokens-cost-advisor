@@ -1,0 +1,5 @@
+resource_id,service,monthly_cost
+EC2-01,EC2,200
+EC2-02,EC2,150
+EC2-03,EC2,300
+EC2-04,EC2,100

@@ -1,0 +1,1001 @@
+application,model,task,input_tokens,output_tokens,latency,prompt_id,retries
+Chatbot,large-model,complex,1570,158,1070,150,2
+Support Bot,large-model,complex,2458,607,212,215,1
+Chatbot,small-model,complex,3001,357,2855,197,2
+Chatbot,large-model,complex,4719,512,697,42,0
+Chatbot,small-model,simple,4330,551,1956,53,2
+Document AI,small-model,complex,1354,164,2485,251,1
+Document AI,small-model,simple,1139,694,1317,295,2
+Support Bot,small-model,complex,2738,253,1394,271,0
+Chatbot,large-model,complex,2102,365,2204,123,0
+Chatbot,large-model,simple,941,920,2853,266,2
+Document AI,small-model,simple,1836,178,2908,29,1
+Chatbot,small-model,simple,4200,414,1847,35,2
+Document AI,large-model,simple,1448,761,1790,6,1
+Chatbot,small-model,complex,3873,659,1690,111,3
+Support Bot,large-model,simple,959,990,2875,294,1
+Chatbot,small-model,complex,892,347,342,77,3
+Chatbot,large-model,simple,4438,889,1424,147,2
+Document AI,small-model,complex,2287,967,2961,67,1
+Chatbot,small-model,complex,2757,709,2726,8,3
+Chatbot,large-model,complex,1638,513,764,122,3
+Document AI,small-model,complex,4308,124,2718,175,3
+Support Bot,small-model,complex,2954,383,2631,179,0
+Support Bot,large-model,complex,1966,548,1915,85,2
+Document AI,small-model,simple,4174,980,616,45,3
+Document AI,large-model,complex,1877,400,2048,136,1
+Document AI,large-model,simple,3097,167,2555,16,3
+Document AI,small-model,simple,641,106,2896,195,0
+Document AI,small-model,complex,3159,916,1917,9,2
+Support Bot,small-model,simple,1339,236,1590,15,0
+Support Bot,small-model,complex,4118,263,1267,102,0
+Document AI,small-model,simple,4417,182,2986,226,0
+Chatbot,small-model,complex,1095,996,2066,278,1
+Document AI,small-model,simple,2404,749,1321,113,2
+Chatbot,large-model,complex,780,519,1488,1,2
+Document AI,small-model,complex,923,172,2006,266,1
+Document AI,large-model,complex,4865,336,2387,208,2
+Support Bot,small-model,complex,4749,145,1704,110,0
+Chatbot,small-model,simple,2250,717,1216,200,2
+Chatbot,large-model,complex,2467,899,1152,12,1
+Support Bot,small-model,simple,4588,361,271,188,0
+Support Bot,small-model,simple,4678,275,1890,154,1
+Support Bot,large-model,simple,3446,265,1491,279,3
+Support Bot,small-model,complex,1949,756,1544,171,0
+Chatbot,small-model,simple,2831,941,2354,134,0
+Chatbot,small-model,simple,2720,469,1082,25,2
+Document AI,large-model,simple,4289,894,338,18,0
+Document AI,small-model,complex,3310,153,2862,190,1
+Support Bot,small-model,complex,2031,789,2520,141,2
+Support Bot,small-model,simple,3490,518,1704,43,3
+Support Bot,small-model,complex,4993,855,2663,284,1
+Document AI,large-model,complex,1643,606,2753,146,3
+Document AI,large-model,simple,1433,440,932,92,3
+Document AI,small-model,simple,1960,226,1948,179,3
+Document AI,small-model,complex,3223,508,623,56,0
+Document AI,large-model,simple,3012,466,1791,155,1
+Document AI,large-model,complex,785,370,589,160,1
+Document AI,small-model,complex,764,743,541,111,0
+Support Bot,large-model,complex,2867,704,1145,137,2
+Support Bot,small-model,complex,3947,478,813,232,3
+Support Bot,large-model,complex,2262,172,692,220,1
+Support Bot,large-model,complex,3548,347,391,68,0
+Document AI,large-model,simple,2881,959,698,249,3
+Chatbot,large-model,simple,2769,884,1021,6,2
+Document AI,small-model,complex,540,142,1935,280,2
+Chatbot,large-model,complex,567,476,1456,94,3
+Support Bot,large-model,complex,1487,140,2168,269,2
+Document AI,small-model,simple,4508,269,426,197,1
+Support Bot,large-model,complex,3698,311,1594,25,1
+Document AI,large-model,simple,3024,592,2386,148,1
+Support Bot,small-model,complex,1585,779,1016,118,2
+Chatbot,large-model,complex,2979,138,1673,66,1
+Chatbot,small-model,simple,2193,468,1286,175,0
+Chatbot,small-model,simple,2815,856,303,76,1
+Document AI,small-model,complex,1278,250,2074,114,1
+Chatbot,small-model,complex,2085,210,1070,111,2
+Document AI,large-model,complex,1992,579,867,249,1
+Chatbot,small-model,simple,1160,535,2242,203,3
+Chatbot,large-model,simple,1848,146,472,147,0
+Document AI,large-model,simple,1799,674,1229,35,2
+Document AI,large-model,simple,4440,836,2431,26,0
+Chatbot,large-model,simple,2486,465,1251,238,3
+Document AI,large-model,simple,2544,168,1773,14,2
+Chatbot,large-model,complex,4016,398,492,45,2
+Document AI,large-model,complex,1558,901,2424,216,1
+Support Bot,large-model,simple,1476,395,2305,233,0
+Support Bot,large-model,complex,1227,302,1492,193,3
+Support Bot,large-model,complex,3027,160,507,51,3
+Support Bot,small-model,simple,3636,929,1176,214,2
+Support Bot,small-model,complex,842,413,1451,151,1
+Chatbot,small-model,simple,1947,260,1470,275,2
+Support Bot,large-model,simple,2879,430,2947,76,2
+Support Bot,small-model,complex,4159,627,1717,220,2
+Support Bot,small-model,simple,1026,437,2330,187,2
+Support Bot,small-model,simple,2396,705,1409,289,3
+Document AI,large-model,simple,2573,403,2499,28,3
+Chatbot,large-model,simple,905,602,1578,180,2
+Support Bot,large-model,simple,2073,749,1973,253,2
+Support Bot,large-model,simple,4240,437,1919,126,1
+Support Bot,small-model,simple,4774,649,2242,177,2
+Chatbot,small-model,simple,4727,738,995,37,3
+Document AI,small-model,complex,2346,374,1096,99,0
+Chatbot,small-model,complex,1978,263,2161,98,3
+Document AI,large-model,complex,2895,542,409,127,1
+Support Bot,large-model,simple,1271,418,2856,168,3
+Support Bot,large-model,simple,1078,688,2694,80,0
+Chatbot,small-model,complex,3401,603,2707,294,2
+Chatbot,large-model,complex,693,785,1167,126,0
+Document AI,large-model,complex,2507,486,671,150,2
+Document AI,small-model,simple,1685,969,2617,16,2
+Chatbot,small-model,complex,2894,932,1122,28,3
+Document AI,large-model,complex,3498,987,336,173,3
+Chatbot,large-model,simple,2292,702,566,46,3
+Document AI,large-model,complex,1610,849,383,236,1
+Chatbot,large-model,simple,4505,875,2719,214,3
+Chatbot,large-model,simple,2761,790,1598,85,1
+Chatbot,large-model,simple,4236,593,2901,282,3
+Document AI,small-model,complex,4293,589,2996,232,2
+Document AI,small-model,complex,2436,820,736,85,1
+Document AI,small-model,simple,4857,172,1802,65,0
+Chatbot,large-model,complex,1229,608,1473,134,1
+Document AI,small-model,complex,4878,489,2757,151,1
+Document AI,large-model,complex,3951,718,2877,115,0
+Chatbot,large-model,complex,4957,956,1296,64,1
+Support Bot,small-model,simple,2640,394,1505,158,2
+Chatbot,large-model,complex,2144,468,1115,77,3
+Document AI,large-model,simple,3300,895,351,146,0
+Chatbot,small-model,simple,641,964,1228,225,3
+Support Bot,small-model,complex,1955,793,1418,103,2
+Chatbot,small-model,simple,2596,648,2177,88,0
+Document AI,large-model,complex,1825,748,2711,168,3
+Support Bot,small-model,complex,1713,949,470,170,3
+Document AI,small-model,simple,1659,667,1386,135,2
+Support Bot,large-model,simple,4999,286,659,50,3
+Support Bot,small-model,simple,840,952,304,134,2
+Chatbot,small-model,simple,4328,869,1910,137,1
+Chatbot,small-model,complex,2468,544,2409,245,2
+Document AI,large-model,complex,1203,669,2598,109,1
+Chatbot,large-model,complex,4913,462,633,287,0
+Chatbot,large-model,simple,2929,222,339,21,3
+Support Bot,large-model,simple,2300,287,1694,90,2
+Chatbot,small-model,simple,1355,841,286,296,2
+Support Bot,large-model,complex,2312,779,1911,112,3
+Support Bot,large-model,simple,3366,519,2430,77,3
+Support Bot,small-model,complex,4142,725,2615,177,0
+Document AI,small-model,simple,682,351,328,148,0
+Document AI,small-model,complex,3612,718,1469,101,2
+Document AI,large-model,complex,4992,648,1801,246,0
+Support Bot,large-model,simple,2017,434,869,117,1
+Document AI,large-model,simple,1856,191,348,92,0
+Document AI,small-model,complex,2674,629,1184,28,0
+Chatbot,small-model,complex,4129,965,1051,25,2
+Document AI,large-model,simple,4128,162,1656,58,1
+Document AI,small-model,simple,4596,761,827,297,0
+Support Bot,small-model,complex,3739,611,1692,134,1
+Support Bot,small-model,simple,4191,238,2693,249,1
+Support Bot,large-model,complex,518,797,2244,38,1
+Support Bot,small-model,complex,3903,284,1083,75,3
+Support Bot,small-model,simple,3504,304,2541,142,3
+Support Bot,large-model,simple,1632,871,1988,168,3
+Document AI,large-model,simple,3839,313,449,259,3
+Support Bot,small-model,simple,3811,355,1147,225,2
+Support Bot,small-model,simple,3872,234,1174,152,0
+Chatbot,large-model,complex,1487,672,1525,19,3
+Document AI,large-model,complex,3821,974,1183,146,2
+Document AI,small-model,simple,673,921,1088,241,0
+Document AI,small-model,simple,4241,187,2317,237,3
+Support Bot,small-model,simple,3552,935,2872,35,0
+Support Bot,small-model,complex,1226,306,1074,190,3
+Support Bot,large-model,simple,4260,228,1526,1,2
+Chatbot,small-model,simple,2375,922,670,153,1
+Support Bot,small-model,complex,4533,102,2187,126,1
+Chatbot,large-model,complex,1489,853,290,226,0
+Document AI,small-model,simple,4244,220,729,221,2
+Support Bot,large-model,simple,3186,484,860,211,1
+Chatbot,small-model,simple,919,713,938,25,3
+Chatbot,small-model,complex,1093,137,2973,16,1
+Support Bot,large-model,simple,2274,440,1071,182,0
+Document AI,large-model,simple,2959,744,1886,129,0
+Document AI,small-model,simple,1435,813,391,42,2
+Document AI,small-model,complex,4308,959,2186,236,0
+Chatbot,small-model,complex,831,120,2385,34,1
+Chatbot,large-model,simple,3949,341,544,45,1
+Chatbot,small-model,simple,3202,554,1208,134,1
+Chatbot,large-model,complex,4506,720,2750,21,1
+Document AI,large-model,complex,4368,402,402,122,2
+Support Bot,small-model,complex,4700,695,772,70,3
+Chatbot,large-model,complex,701,694,391,48,3
+Chatbot,small-model,complex,2997,902,2252,39,2
+Document AI,small-model,complex,2342,168,2113,287,0
+Support Bot,small-model,complex,2366,228,1916,10,3
+Support Bot,small-model,complex,2496,295,510,30,0
+Document AI,small-model,complex,1409,239,2796,244,3
+Document AI,large-model,simple,4805,543,2303,274,0
+Support Bot,large-model,simple,3689,382,642,88,2
+Chatbot,small-model,simple,1270,411,1460,244,1
+Support Bot,small-model,complex,3655,845,1069,15,0
+Document AI,large-model,simple,3001,634,784,4,1
+Chatbot,large-model,complex,3214,764,1794,191,0
+Chatbot,large-model,complex,4085,376,2999,168,0
+Document AI,large-model,simple,2128,160,1737,9,0
+Document AI,small-model,complex,886,418,559,109,0
+Document AI,small-model,simple,3921,989,1923,137,0
+Support Bot,large-model,simple,4508,151,2277,154,1
+Support Bot,small-model,simple,4593,955,2002,209,0
+Chatbot,large-model,complex,4863,252,2211,272,1
+Document AI,small-model,simple,2966,848,2355,143,2
+Chatbot,large-model,complex,2782,410,1043,99,3
+Chatbot,small-model,simple,2356,913,1825,69,0
+Chatbot,large-model,simple,2498,643,2964,247,3
+Chatbot,large-model,simple,1736,666,1090,261,1
+Document AI,small-model,complex,4644,963,2191,276,2
+Chatbot,large-model,complex,1650,488,2182,79,2
+Document AI,small-model,complex,4818,647,1159,146,2
+Document AI,small-model,simple,1931,721,1668,111,3
+Support Bot,large-model,simple,2319,276,1661,258,1
+Document AI,small-model,complex,2824,461,931,93,0
+Support Bot,small-model,complex,1630,413,805,13,0
+Document AI,small-model,complex,3158,906,2704,260,1
+Document AI,small-model,complex,4000,947,814,109,3
+Document AI,small-model,complex,874,196,2945,189,0
+Support Bot,large-model,complex,2620,980,2204,95,1
+Support Bot,small-model,simple,4520,312,1919,105,0
+Chatbot,small-model,complex,2521,928,873,8,2
+Support Bot,small-model,simple,4205,236,1470,67,0
+Support Bot,small-model,simple,3759,105,2790,191,3
+Support Bot,small-model,complex,3935,208,1787,256,1
+Support Bot,large-model,complex,2389,646,1811,9,3
+Chatbot,small-model,simple,2323,138,1096,117,1
+Support Bot,large-model,complex,1974,761,1662,267,2
+Document AI,large-model,complex,2742,524,477,99,1
+Document AI,large-model,simple,3743,729,751,298,0
+Support Bot,large-model,simple,3634,360,1836,164,0
+Support Bot,small-model,simple,2570,525,2358,141,2
+Document AI,large-model,complex,859,186,2632,268,1
+Document AI,large-model,simple,2541,564,960,37,2
+Chatbot,small-model,complex,1641,175,2941,74,0
+Document AI,small-model,simple,2135,570,1649,73,3
+Document AI,small-model,simple,4500,513,604,199,2
+Support Bot,large-model,simple,2443,924,1558,130,3
+Document AI,small-model,complex,3861,994,1432,246,3
+Chatbot,small-model,complex,3480,825,221,60,1
+Document AI,large-model,simple,506,556,877,279,2
+Support Bot,small-model,simple,3767,384,2858,103,3
+Support Bot,small-model,simple,2091,338,2228,296,3
+Document AI,small-model,complex,3764,776,1431,151,1
+Support Bot,small-model,simple,3106,698,2255,157,1
+Chatbot,large-model,complex,3719,752,2949,206,0
+Chatbot,small-model,simple,3773,771,2008,179,3
+Document AI,small-model,simple,1413,657,728,197,0
+Document AI,large-model,simple,2511,471,2237,223,3
+Document AI,small-model,simple,1942,594,2849,89,0
+Support Bot,large-model,simple,3554,723,1876,287,1
+Chatbot,small-model,simple,4046,144,856,276,2
+Chatbot,large-model,complex,4721,500,365,236,1
+Support Bot,large-model,simple,3428,346,1048,183,0
+Chatbot,large-model,complex,2329,715,695,209,0
+Document AI,large-model,simple,1075,696,789,130,2
+Document AI,small-model,simple,1429,549,628,153,3
+Document AI,large-model,complex,4259,584,362,13,0
+Chatbot,small-model,simple,4199,745,2613,122,0
+Document AI,large-model,complex,1963,719,1462,220,0
+Support Bot,large-model,complex,3775,117,271,106,2
+Support Bot,large-model,simple,1554,705,854,70,1
+Chatbot,small-model,complex,2400,761,468,195,0
+Support Bot,large-model,complex,1957,857,1976,186,2
+Support Bot,small-model,simple,1899,388,2662,99,0
+Chatbot,small-model,complex,3915,513,1468,82,3
+Document AI,small-model,simple,942,820,1215,75,2
+Document AI,small-model,simple,4150,737,2922,192,0
+Document AI,small-model,simple,1678,334,1283,214,2
+Chatbot,small-model,simple,4958,515,205,144,0
+Support Bot,small-model,complex,1757,598,1181,216,1
+Document AI,small-model,simple,4134,733,2817,15,0
+Document AI,small-model,simple,2341,749,606,217,2
+Chatbot,large-model,complex,2809,214,2153,35,3
+Document AI,large-model,simple,1410,773,2273,183,3
+Chatbot,large-model,simple,4840,812,1185,270,3
+Support Bot,large-model,complex,4509,333,589,100,0
+Chatbot,large-model,complex,2669,639,909,7,1
+Chatbot,small-model,complex,2672,110,2818,30,0
+Chatbot,small-model,complex,623,305,1671,144,3
+Chatbot,small-model,complex,3658,778,953,111,2
+Support Bot,small-model,complex,1285,346,2393,232,3
+Support Bot,small-model,complex,2916,658,1611,179,2
+Document AI,small-model,simple,1296,857,1472,72,1
+Support Bot,small-model,complex,4672,226,725,210,2
+Support Bot,large-model,complex,4654,246,1685,220,0
+Document AI,large-model,complex,2436,217,2260,80,0
+Support Bot,large-model,simple,2656,481,2631,83,0
+Chatbot,large-model,simple,4307,511,755,42,2
+Chatbot,small-model,complex,1801,763,218,273,0
+Document AI,small-model,complex,4663,683,774,191,0
+Document AI,small-model,complex,3640,462,2998,173,0
+Document AI,large-model,simple,3736,608,1203,7,1
+Chatbot,small-model,simple,2852,236,2666,155,2
+Support Bot,small-model,complex,2432,274,2666,10,2
+Chatbot,small-model,simple,3221,388,2138,34,3
+Document AI,large-model,complex,864,580,2139,36,2
+Support Bot,small-model,simple,2890,118,1835,6,1
+Support Bot,large-model,simple,1446,294,1898,215,2
+Chatbot,large-model,complex,1877,429,2369,134,1
+Document AI,large-model,complex,1939,274,631,285,1
+Chatbot,large-model,complex,3680,548,2291,126,2
+Support Bot,small-model,complex,840,453,2095,174,3
+Chatbot,large-model,simple,3489,598,2143,152,0
+Chatbot,large-model,simple,882,240,1540,26,0
+Document AI,small-model,simple,2056,857,2628,115,2
+Document AI,small-model,complex,799,996,344,284,2
+Support Bot,large-model,simple,638,192,2610,75,1
+Chatbot,small-model,complex,858,338,1273,166,2
+Chatbot,large-model,simple,2022,304,1288,189,1
+Chatbot,large-model,complex,3956,659,2602,78,3
+Support Bot,large-model,complex,2127,532,999,90,2
+Support Bot,large-model,simple,1803,344,1351,176,0
+Document AI,small-model,complex,1634,931,2645,21,0
+Document AI,large-model,complex,2686,416,2156,54,2
+Document AI,small-model,simple,3670,394,662,184,1
+Chatbot,small-model,complex,4335,739,1974,222,0
+Chatbot,small-model,complex,2651,955,2245,179,1
+Document AI,small-model,complex,1737,381,1007,276,2
+Chatbot,large-model,simple,4235,116,386,112,2
+Document AI,small-model,simple,3334,170,1943,224,0
+Support Bot,large-model,complex,4760,368,931,214,2
+Document AI,small-model,simple,1498,424,2135,59,3
+Support Bot,small-model,complex,3067,893,1413,109,3
+Chatbot,large-model,complex,1807,404,1611,157,0
+Document AI,large-model,complex,1156,550,628,191,3
+Chatbot,large-model,complex,3160,106,1507,200,1
+Support Bot,small-model,complex,2711,413,2484,196,0
+Support Bot,small-model,simple,2409,916,1417,35,0
+Support Bot,large-model,complex,4230,202,1510,246,1
+Chatbot,large-model,simple,2546,920,970,237,3
+Chatbot,large-model,simple,3662,292,957,104,3
+Chatbot,large-model,complex,1640,852,335,7,3
+Chatbot,small-model,complex,766,673,991,283,0
+Support Bot,large-model,simple,2345,628,370,1,0
+Support Bot,large-model,simple,2208,270,2406,219,3
+Document AI,large-model,simple,4130,636,2448,230,2
+Document AI,large-model,complex,3711,350,1780,172,3
+Chatbot,small-model,simple,2793,864,1161,87,1
+Support Bot,large-model,complex,4232,486,2830,41,0
+Support Bot,small-model,complex,4329,306,1075,123,1
+Support Bot,large-model,complex,2010,640,2618,298,1
+Document AI,large-model,simple,975,728,302,178,0
+Document AI,small-model,complex,1476,515,1201,63,2
+Support Bot,large-model,complex,1707,893,1348,165,3
+Support Bot,small-model,complex,2460,479,1681,187,1
+Support Bot,small-model,complex,1057,243,857,209,0
+Document AI,large-model,complex,1382,124,1420,227,1
+Support Bot,small-model,simple,2694,921,2980,48,3
+Support Bot,small-model,complex,3167,767,622,224,2
+Chatbot,small-model,complex,2110,172,2819,3,2
+Chatbot,small-model,simple,3988,731,370,175,2
+Document AI,small-model,complex,2954,923,2420,99,0
+Support Bot,small-model,simple,4994,932,2910,116,0
+Support Bot,small-model,complex,2446,192,652,270,2
+Chatbot,small-model,simple,3308,604,2597,253,3
+Document AI,large-model,simple,4325,697,2175,95,3
+Chatbot,large-model,complex,4036,435,1857,273,0
+Chatbot,small-model,complex,4302,524,2741,24,2
+Chatbot,large-model,complex,4677,598,2867,116,3
+Chatbot,small-model,simple,2470,463,2253,151,3
+Support Bot,small-model,simple,4322,729,487,50,3
+Support Bot,large-model,simple,3319,844,1841,206,0
+Chatbot,small-model,complex,1402,298,1647,79,2
+Document AI,small-model,simple,864,817,2113,70,1
+Document AI,small-model,simple,4758,512,807,27,2
+Document AI,small-model,complex,3619,438,656,271,2
+Document AI,large-model,simple,3058,758,1964,50,0
+Chatbot,small-model,simple,2363,528,1425,292,3
+Support Bot,small-model,complex,615,882,1435,247,3
+Document AI,small-model,simple,2884,998,1229,264,0
+Chatbot,large-model,complex,4435,238,2871,79,0
+Document AI,small-model,complex,2990,792,2623,190,0
+Document AI,large-model,complex,1442,641,646,47,0
+Chatbot,large-model,complex,2224,156,1034,189,0
+Support Bot,small-model,complex,2834,331,1010,256,1
+Support Bot,small-model,simple,3267,757,1624,222,2
+Chatbot,large-model,simple,1637,534,1611,241,2
+Support Bot,small-model,complex,3027,483,1158,269,2
+Chatbot,large-model,complex,4617,659,1675,1,3
+Chatbot,large-model,simple,3920,293,1008,34,1
+Chatbot,small-model,complex,4406,835,1178,79,2
+Support Bot,small-model,complex,4137,747,2663,236,3
+Chatbot,large-model,complex,3453,633,925,98,1
+Document AI,large-model,simple,2867,617,2701,82,1
+Support Bot,large-model,simple,4721,815,1416,192,3
+Support Bot,large-model,complex,776,850,2397,253,1
+Support Bot,small-model,complex,2499,284,2103,38,3
+Support Bot,small-model,simple,1727,971,978,14,2
+Document AI,small-model,simple,4252,391,1172,209,3
+Support Bot,small-model,complex,4235,434,1738,89,1
+Support Bot,small-model,complex,1195,831,1616,56,2
+Chatbot,large-model,simple,1809,215,2323,94,2
+Support Bot,small-model,simple,4652,924,798,93,0
+Document AI,small-model,simple,3734,148,424,85,0
+Document AI,small-model,complex,4614,784,1753,245,1
+Document AI,small-model,simple,2811,181,2360,22,3
+Document AI,small-model,complex,3341,933,2498,291,3
+Support Bot,large-model,simple,4708,432,1040,272,1
+Support Bot,large-model,simple,4059,656,2014,122,2
+Document AI,large-model,simple,3898,434,913,128,1
+Document AI,small-model,simple,1041,631,1306,113,1
+Support Bot,large-model,complex,3194,320,324,273,2
+Document AI,large-model,complex,1588,734,1292,130,3
+Chatbot,small-model,simple,3863,845,1479,132,1
+Document AI,small-model,complex,524,832,1950,85,3
+Document AI,small-model,simple,2072,422,229,81,1
+Chatbot,large-model,simple,3458,950,2528,69,2
+Chatbot,large-model,simple,4736,102,2217,148,2
+Support Bot,small-model,simple,2267,793,2615,16,0
+Support Bot,small-model,complex,2735,305,694,105,2
+Chatbot,large-model,simple,700,931,1809,165,0
+Chatbot,large-model,simple,3698,139,917,201,1
+Support Bot,small-model,complex,756,158,1216,197,3
+Document AI,small-model,simple,4247,673,1537,185,2
+Chatbot,large-model,simple,2741,743,805,265,2
+Support Bot,small-model,simple,3675,606,574,100,2
+Document AI,large-model,complex,4106,671,2886,214,1
+Chatbot,large-model,simple,3836,983,2160,278,0
+Document AI,large-model,complex,913,942,1248,162,1
+Support Bot,large-model,simple,2514,221,1557,157,3
+Chatbot,small-model,simple,1881,578,315,251,1
+Document AI,small-model,complex,1598,718,2295,97,3
+Chatbot,large-model,simple,3926,195,2001,18,2
+Document AI,large-model,simple,4155,958,2346,97,3
+Support Bot,large-model,complex,1409,513,1682,1,3
+Support Bot,large-model,complex,687,334,1746,216,0
+Chatbot,large-model,complex,4544,997,1820,132,3
+Document AI,small-model,complex,4256,161,2652,260,3
+Chatbot,small-model,complex,2515,355,884,125,1
+Chatbot,small-model,simple,2592,660,2750,82,2
+Document AI,small-model,complex,4144,447,1671,283,1
+Document AI,large-model,simple,2630,770,1799,171,1
+Document AI,large-model,simple,857,223,2505,59,2
+Support Bot,large-model,simple,2922,581,2368,32,2
+Chatbot,large-model,complex,4757,416,1009,161,3
+Chatbot,large-model,complex,1997,603,1177,284,3
+Support Bot,small-model,simple,2658,818,2301,106,0
+Document AI,large-model,complex,3055,147,1554,105,1
+Support Bot,small-model,complex,2842,508,983,228,2
+Support Bot,small-model,complex,3451,235,440,188,3
+Support Bot,small-model,complex,1738,300,1978,70,2
+Chatbot,small-model,simple,1473,349,1753,290,3
+Support Bot,large-model,simple,4465,413,682,87,0
+Chatbot,small-model,complex,1550,968,1212,56,0
+Chatbot,small-model,simple,4201,467,386,113,2
+Chatbot,small-model,complex,3280,528,2081,13,0
+Document AI,large-model,complex,2088,929,2903,18,2
+Chatbot,large-model,simple,4378,906,2509,182,3
+Chatbot,large-model,simple,2868,579,1152,113,1
+Document AI,small-model,simple,936,413,1587,229,0
+Chatbot,small-model,complex,3328,599,690,171,3
+Support Bot,large-model,simple,2056,820,630,295,1
+Support Bot,small-model,complex,4358,454,438,189,1
+Chatbot,large-model,simple,1804,584,2551,79,1
+Document AI,large-model,simple,2884,310,2545,146,3
+Support Bot,small-model,complex,682,803,275,182,3
+Document AI,small-model,complex,2089,143,1556,286,2
+Document AI,small-model,complex,2087,640,2123,250,1
+Support Bot,small-model,complex,1159,670,1981,196,1
+Document AI,large-model,complex,659,682,2889,71,1
+Support Bot,large-model,complex,4453,191,1026,248,2
+Document AI,large-model,complex,1511,364,2530,146,1
+Support Bot,large-model,complex,552,994,790,106,3
+Chatbot,large-model,simple,2807,319,2319,263,1
+Support Bot,small-model,complex,1728,541,2950,296,0
+Support Bot,large-model,complex,1535,500,2102,70,3
+Support Bot,large-model,simple,4202,499,2110,193,2
+Support Bot,large-model,complex,4545,826,774,68,1
+Document AI,small-model,simple,4949,998,1091,52,0
+Chatbot,small-model,simple,1764,888,2259,285,2
+Support Bot,small-model,complex,2384,675,340,9,2
+Document AI,small-model,simple,2309,957,1989,251,3
+Chatbot,large-model,complex,3667,903,216,298,2
+Chatbot,large-model,simple,4297,589,1286,184,2
+Chatbot,small-model,simple,2841,584,452,179,2
+Chatbot,small-model,simple,3914,856,664,198,2
+Support Bot,large-model,complex,1317,569,575,128,1
+Support Bot,large-model,complex,2937,673,2027,20,1
+Document AI,small-model,simple,1388,943,719,65,1
+Document AI,small-model,simple,1167,781,2060,182,1
+Document AI,small-model,complex,3124,544,289,241,0
+Chatbot,small-model,complex,4732,368,919,24,1
+Chatbot,large-model,simple,1318,366,829,83,2
+Support Bot,large-model,simple,2688,153,2084,185,1
+Chatbot,large-model,complex,1606,627,275,99,1
+Chatbot,small-model,complex,2724,619,1125,62,3
+Chatbot,small-model,complex,697,715,2647,286,2
+Document AI,large-model,complex,3171,158,2005,22,1
+Document AI,large-model,complex,3992,924,1169,212,1
+Support Bot,large-model,simple,2948,139,1294,126,1
+Chatbot,large-model,complex,970,336,2228,42,0
+Chatbot,small-model,simple,2448,485,1604,98,1
+Support Bot,large-model,complex,4399,705,394,31,3
+Chatbot,large-model,simple,2510,833,427,158,2
+Chatbot,large-model,complex,4300,815,1659,112,2
+Document AI,large-model,complex,4618,749,660,247,1
+Support Bot,large-model,simple,4296,399,817,122,1
+Support Bot,large-model,simple,4488,494,263,273,1
+Support Bot,large-model,complex,734,306,2412,294,2
+Support Bot,small-model,complex,1428,435,2274,207,2
+Document AI,small-model,complex,4107,692,484,110,0
+Document AI,small-model,complex,1022,829,1883,278,3
+Chatbot,small-model,complex,4023,613,2528,56,0
+Chatbot,large-model,simple,2129,277,1037,57,3
+Chatbot,small-model,simple,1816,495,1030,291,0
+Chatbot,small-model,complex,3357,470,1387,114,2
+Document AI,large-model,simple,1624,957,423,198,0
+Support Bot,large-model,simple,3087,890,983,179,3
+Document AI,small-model,simple,1523,757,1149,219,1
+Chatbot,small-model,complex,1878,417,244,277,3
+Document AI,large-model,simple,3874,835,2010,16,1
+Support Bot,small-model,complex,2019,468,670,61,2
+Support Bot,large-model,simple,726,483,2281,54,3
+Document AI,large-model,complex,1391,161,2900,168,0
+Document AI,large-model,simple,4572,905,1029,26,3
+Document AI,large-model,complex,2757,604,2109,65,1
+Chatbot,small-model,complex,3288,338,2468,100,2
+Document AI,large-model,simple,896,294,2091,74,0
+Document AI,large-model,complex,2578,777,2781,192,3
+Document AI,small-model,complex,4924,321,891,171,1
+Support Bot,large-model,complex,3737,160,1590,273,0
+Support Bot,small-model,complex,4393,228,1131,187,2
+Chatbot,small-model,complex,2505,784,1040,23,0
+Chatbot,small-model,complex,2516,255,2138,181,2
+Support Bot,large-model,complex,3671,477,1773,108,0
+Support Bot,small-model,complex,3168,721,2829,162,3
+Support Bot,small-model,simple,2378,880,2486,206,1
+Document AI,large-model,simple,1696,967,2688,78,3
+Document AI,small-model,complex,2272,889,347,16,3
+Support Bot,small-model,complex,661,685,1232,96,2
+Document AI,small-model,simple,4476,536,1511,147,2
+Document AI,small-model,simple,2251,306,587,2,2
+Chatbot,small-model,simple,1275,487,2073,10,3
+Support Bot,large-model,complex,1439,579,1115,125,0
+Support Bot,small-model,simple,3720,890,2078,81,0
+Document AI,small-model,complex,1039,986,2885,140,3
+Support Bot,large-model,complex,1961,937,477,150,3
+Chatbot,large-model,simple,855,439,2177,288,1
+Chatbot,large-model,complex,4104,968,2059,129,2
+Chatbot,small-model,complex,3823,439,2025,239,2
+Support Bot,large-model,complex,734,303,2836,58,3
+Support Bot,small-model,complex,2048,260,2033,198,3
+Support Bot,small-model,simple,2596,639,2896,211,0
+Support Bot,large-model,simple,4713,491,817,45,3
+Support Bot,large-model,complex,2601,868,1830,97,0
+Chatbot,small-model,complex,2173,776,2382,279,3
+Document AI,large-model,simple,2600,674,779,23,1
+Chatbot,small-model,complex,4157,633,1370,44,1
+Support Bot,large-model,simple,4096,169,689,27,0
+Chatbot,large-model,complex,4248,992,2725,282,2
+Support Bot,large-model,complex,3673,504,1382,97,1
+Support Bot,small-model,simple,2315,707,583,36,0
+Chatbot,large-model,simple,4341,774,362,109,3
+Support Bot,small-model,simple,2505,690,2688,55,3
+Document AI,small-model,simple,4993,616,2076,192,0
+Support Bot,small-model,complex,1174,927,1412,219,2
+Document AI,small-model,simple,886,219,2662,185,0
+Document AI,large-model,complex,2658,913,1562,69,0
+Support Bot,small-model,simple,3161,789,1830,130,1
+Chatbot,small-model,simple,2564,787,1404,55,0
+Document AI,large-model,complex,4351,316,487,97,0
+Chatbot,small-model,simple,3753,155,2057,87,3
+Document AI,large-model,simple,4766,465,386,294,1
+Support Bot,small-model,simple,1239,798,2107,119,3
+Support Bot,large-model,simple,1901,603,1361,208,3
+Document AI,small-model,complex,3759,843,329,154,2
+Support Bot,large-model,complex,2777,866,2441,35,2
+Document AI,small-model,simple,4404,554,2563,79,1
+Support Bot,small-model,simple,4423,203,2087,67,1
+Chatbot,large-model,simple,4714,176,343,34,2
+Support Bot,large-model,complex,3727,329,215,97,2
+Chatbot,large-model,complex,3331,357,2670,169,2
+Support Bot,large-model,complex,4258,363,444,169,2
+Chatbot,small-model,complex,3012,430,1126,151,2
+Support Bot,small-model,simple,2651,281,2376,71,3
+Chatbot,large-model,simple,4175,992,1106,3,1
+Document AI,small-model,simple,3245,867,1086,32,3
+Document AI,large-model,complex,4366,649,540,287,3
+Chatbot,large-model,simple,4264,787,2251,82,0
+Support Bot,small-model,complex,2722,126,1633,43,3
+Chatbot,small-model,complex,3292,375,505,105,2
+Support Bot,small-model,simple,2197,751,1107,1,2
+Document AI,small-model,simple,3962,398,2854,61,0
+Support Bot,small-model,simple,4563,898,1571,270,0
+Document AI,small-model,complex,2024,190,520,180,0
+Support Bot,small-model,complex,532,579,758,224,0
+Support Bot,large-model,simple,4525,672,1404,6,0
+Support Bot,large-model,simple,3066,557,2865,103,3
+Chatbot,large-model,complex,3303,550,2958,10,0
+Chatbot,large-model,simple,4396,464,1609,71,3
+Document AI,large-model,complex,4209,958,1841,90,1
+Document AI,small-model,complex,1219,774,1331,226,0
+Chatbot,large-model,simple,1472,450,2778,158,0
+Document AI,large-model,simple,4218,754,2657,228,3
+Chatbot,large-model,simple,4902,499,1017,126,1
+Support Bot,large-model,simple,2707,352,1394,209,3
+Document AI,large-model,complex,4926,880,2740,97,3
+Document AI,large-model,complex,4820,980,211,74,0
+Chatbot,large-model,complex,3530,902,394,115,2
+Document AI,small-model,simple,4075,558,2737,191,2
+Document AI,small-model,complex,3616,798,2429,170,3
+Support Bot,large-model,simple,3785,598,855,204,0
+Document AI,small-model,simple,1143,607,2121,56,1
+Support Bot,small-model,simple,694,403,2941,208,2
+Chatbot,small-model,simple,4496,600,2277,41,1
+Document AI,small-model,simple,988,902,1819,32,2
+Support Bot,large-model,simple,2704,697,1319,15,0
+Chatbot,small-model,complex,3157,265,977,62,3
+Document AI,small-model,simple,3776,514,643,155,1
+Chatbot,small-model,complex,1602,561,497,284,1
+Document AI,large-model,complex,1741,213,1007,209,3
+Chatbot,large-model,simple,1015,532,1960,187,1
+Chatbot,large-model,simple,892,455,1044,130,2
+Support Bot,large-model,simple,1130,794,1215,127,3
+Chatbot,large-model,complex,4216,306,1584,292,2
+Document AI,large-model,simple,2347,867,1597,114,2
+Document AI,large-model,complex,3155,334,753,199,0
+Support Bot,small-model,simple,1479,541,2550,13,2
+Document AI,small-model,simple,3902,454,620,271,0
+Document AI,small-model,complex,4371,614,1469,89,1
+Document AI,large-model,complex,777,307,1460,215,1
+Chatbot,large-model,simple,732,808,384,278,0
+Chatbot,large-model,complex,2052,952,667,203,2
+Document AI,large-model,complex,3770,224,2610,74,3
+Support Bot,large-model,complex,2909,237,1506,25,3
+Chatbot,small-model,complex,4012,438,1776,101,0
+Support Bot,small-model,complex,525,636,535,176,1
+Document AI,large-model,simple,960,167,2409,117,1
+Document AI,large-model,simple,4264,672,1697,166,3
+Chatbot,large-model,complex,3931,640,2259,41,0
+Document AI,large-model,simple,3983,482,1647,120,3
+Chatbot,small-model,simple,2494,118,787,97,2
+Document AI,large-model,complex,990,782,2081,145,2
+Document AI,large-model,simple,1572,549,400,216,0
+Chatbot,large-model,complex,3673,173,721,229,0
+Chatbot,large-model,complex,715,672,2087,130,2
+Chatbot,small-model,simple,2223,764,2752,137,1
+Document AI,large-model,complex,2092,375,1911,273,0
+Document AI,large-model,complex,3106,147,987,117,2
+Support Bot,small-model,complex,658,310,259,94,2
+Chatbot,small-model,complex,3813,954,777,168,1
+Document AI,small-model,complex,3341,750,520,203,1
+Document AI,large-model,simple,2276,721,1658,149,1
+Chatbot,large-model,simple,2552,794,2237,183,1
+Support Bot,small-model,complex,2795,639,1122,152,3
+Chatbot,small-model,complex,2196,808,1609,74,1
+Support Bot,small-model,simple,3493,290,1894,274,3
+Document AI,small-model,complex,2969,414,768,42,0
+Support Bot,small-model,simple,2446,662,1301,212,2
+Document AI,small-model,complex,4309,760,726,101,3
+Chatbot,large-model,complex,3283,879,2771,45,0
+Chatbot,large-model,complex,4144,661,2860,82,0
+Chatbot,large-model,complex,3000,999,2372,17,3
+Support Bot,small-model,complex,4145,857,1070,73,0
+Document AI,small-model,complex,3145,212,479,14,0
+Chatbot,small-model,complex,2849,269,2869,157,3
+Chatbot,small-model,simple,2432,567,2092,223,0
+Document AI,small-model,simple,3794,777,1951,132,1
+Chatbot,small-model,simple,2257,113,873,47,1
+Document AI,large-model,complex,1616,814,1351,107,2
+Document AI,large-model,complex,3067,387,2561,108,0
+Document AI,small-model,complex,3999,288,531,265,2
+Document AI,large-model,complex,992,254,1373,205,1
+Document AI,small-model,complex,3806,666,2239,79,1
+Support Bot,large-model,complex,1119,793,1677,155,1
+Chatbot,small-model,complex,3732,821,235,271,0
+Support Bot,small-model,simple,4323,987,1908,247,0
+Chatbot,large-model,complex,2880,570,1643,19,1
+Support Bot,large-model,simple,2046,174,2453,26,2
+Document AI,small-model,simple,4063,376,2886,217,2
+Chatbot,small-model,complex,2105,744,1579,154,3
+Chatbot,large-model,complex,4252,442,639,154,1
+Support Bot,large-model,simple,2390,524,2976,174,2
+Support Bot,small-model,simple,1775,670,1319,92,1
+Chatbot,large-model,complex,3243,610,363,181,2
+Support Bot,small-model,complex,2993,956,347,131,3
+Support Bot,small-model,simple,856,281,2541,298,3
+Support Bot,small-model,complex,1369,557,394,275,1
+Document AI,small-model,complex,1385,950,862,273,2
+Document AI,large-model,complex,2501,932,679,76,0
+Support Bot,large-model,simple,1783,163,322,177,3
+Support Bot,large-model,simple,1119,938,1623,184,1
+Document AI,large-model,simple,1382,359,2946,131,1
+Document AI,large-model,complex,1296,292,1164,49,2
+Chatbot,large-model,complex,4142,754,2908,55,1
+Chatbot,large-model,simple,3925,715,1978,154,3
+Document AI,small-model,simple,1796,505,1685,200,1
+Support Bot,large-model,simple,744,825,2214,118,1
+Support Bot,large-model,complex,3395,853,909,263,0
+Support Bot,small-model,simple,1429,820,2643,46,0
+Support Bot,large-model,simple,1019,192,1111,189,3
+Chatbot,large-model,complex,3712,529,1560,129,2
+Document AI,small-model,complex,2909,753,2564,49,0
+Support Bot,large-model,complex,507,533,1934,25,2
+Chatbot,large-model,simple,3025,503,2023,266,3
+Support Bot,large-model,complex,3923,533,1779,118,0
+Document AI,small-model,complex,2519,211,880,144,2
+Chatbot,large-model,simple,4782,474,1533,200,0
+Document AI,large-model,complex,4167,158,2742,157,3
+Document AI,small-model,simple,4171,142,755,134,3
+Chatbot,large-model,simple,3301,306,809,148,0
+Chatbot,small-model,complex,585,879,2356,71,2
+Chatbot,small-model,complex,3615,395,571,233,1
+Chatbot,large-model,complex,4732,217,815,299,1
+Chatbot,small-model,complex,2968,631,2114,154,0
+Chatbot,small-model,complex,4119,321,2453,90,2
+Chatbot,large-model,complex,2136,265,1046,199,1
+Support Bot,small-model,simple,4083,742,242,161,3
+Document AI,small-model,simple,4509,255,1064,26,2
+Chatbot,large-model,complex,3826,283,1468,121,1
+Support Bot,large-model,simple,2718,189,1578,212,2
+Support Bot,large-model,complex,2717,193,984,63,0
+Support Bot,small-model,simple,2869,112,675,68,2
+Document AI,large-model,simple,4138,933,282,253,1
+Chatbot,small-model,simple,3003,904,1333,2,0
+Support Bot,small-model,complex,1443,841,2437,108,2
+Document AI,small-model,simple,3337,933,999,286,3
+Document AI,small-model,complex,3160,903,1135,49,1
+Document AI,small-model,simple,3436,537,2498,140,0
+Support Bot,small-model,simple,4944,637,2538,218,2
+Chatbot,small-model,simple,4447,686,1868,44,3
+Support Bot,large-model,simple,2176,975,525,269,1
+Support Bot,large-model,simple,1696,910,1734,78,3
+Chatbot,small-model,complex,4605,249,2185,216,2
+Chatbot,small-model,complex,3287,759,2164,98,2
+Chatbot,large-model,simple,1961,107,1036,236,0
+Document AI,small-model,simple,3818,128,707,282,3
+Chatbot,large-model,simple,1166,395,2978,149,0
+Support Bot,large-model,simple,2676,820,2319,66,1
+Chatbot,large-model,complex,4243,739,1470,234,0
+Support Bot,small-model,simple,1100,439,840,87,1
+Document AI,small-model,complex,3152,727,2078,79,2
+Support Bot,large-model,simple,4922,538,807,205,2
+Support Bot,large-model,complex,4324,243,2158,279,3
+Chatbot,large-model,simple,4406,929,765,254,1
+Chatbot,large-model,simple,1479,846,1567,130,2
+Support Bot,large-model,complex,2951,618,2301,84,3
+Chatbot,small-model,simple,1128,144,1953,276,3
+Document AI,large-model,simple,2129,338,2775,187,0
+Document AI,small-model,simple,4196,254,2858,46,3
+Chatbot,large-model,complex,3930,280,1781,183,2
+Document AI,small-model,simple,4174,314,2186,268,0
+Chatbot,small-model,simple,4429,187,2440,296,1
+Support Bot,small-model,complex,3265,355,2305,100,1
+Support Bot,small-model,complex,4869,610,328,78,2
+Document AI,small-model,complex,615,172,2072,272,2
+Chatbot,small-model,simple,2503,278,905,162,0
+Chatbot,large-model,simple,1192,311,1051,44,0
+Document AI,small-model,simple,3662,904,207,238,2
+Support Bot,large-model,complex,1605,333,2276,134,2
+Document AI,small-model,simple,3508,564,1335,192,1
+Support Bot,small-model,simple,2661,850,2378,278,1
+Chatbot,large-model,complex,653,322,2435,18,1
+Support Bot,small-model,complex,4199,730,1898,12,2
+Document AI,large-model,complex,4910,924,2956,180,3
+Chatbot,large-model,complex,4286,363,1698,123,2
+Document AI,large-model,complex,1564,306,2459,246,2
+Document AI,large-model,simple,4700,706,1844,222,1
+Support Bot,small-model,complex,2413,984,475,51,2
+Document AI,small-model,simple,1716,833,1902,71,0
+Support Bot,large-model,simple,2901,465,1995,48,2
+Chatbot,small-model,complex,2272,375,442,19,2
+Support Bot,small-model,complex,2460,479,2932,262,2
+Chatbot,large-model,complex,3280,842,370,84,2
+Support Bot,small-model,simple,3371,408,852,155,3
+Document AI,large-model,complex,1160,730,2132,53,2
+Support Bot,large-model,complex,3135,367,2435,107,0
+Support Bot,small-model,complex,2829,884,1309,135,0
+Chatbot,small-model,complex,4454,163,1699,69,2
+Document AI,small-model,complex,2950,909,2299,11,1
+Support Bot,large-model,simple,1632,449,2358,143,3
+Document AI,large-model,simple,1199,593,2172,192,2
+Support Bot,small-model,simple,2538,622,1266,69,2
+Support Bot,small-model,complex,2679,197,2458,23,2
+Document AI,small-model,complex,3338,170,2235,181,1
+Support Bot,small-model,complex,1373,463,1057,293,1
+Document AI,large-model,simple,583,669,2874,9,1
+Support Bot,small-model,complex,1922,901,1249,271,3
+Chatbot,large-model,complex,3175,862,498,93,0
+Document AI,large-model,complex,3680,375,1123,17,3
+Support Bot,small-model,simple,4816,149,336,154,1
+Support Bot,small-model,complex,4475,457,1243,149,0
+Chatbot,small-model,simple,1891,827,2687,267,0
+Document AI,large-model,complex,3718,663,410,106,1
+Support Bot,small-model,simple,4707,882,2999,35,1
+Chatbot,small-model,simple,1114,584,1774,119,3
+Support Bot,large-model,simple,3471,183,2682,14,1
+Document AI,small-model,complex,4065,998,979,14,0
+Support Bot,large-model,complex,4076,904,1430,266,2
+Support Bot,small-model,simple,770,737,2686,140,1
+Support Bot,large-model,simple,4566,907,2002,294,1
+Support Bot,small-model,complex,2968,683,2913,119,3
+Chatbot,small-model,complex,1890,395,1265,238,3
+Chatbot,large-model,simple,3854,335,610,34,1
+Document AI,large-model,complex,4635,155,2857,169,0
+Chatbot,small-model,complex,4107,459,626,10,0
+Chatbot,large-model,complex,3083,209,1671,122,2
+Document AI,large-model,complex,4573,291,1141,145,1
+Chatbot,large-model,simple,3575,192,2107,223,3
+Chatbot,large-model,complex,4406,961,941,257,0
+Document AI,small-model,complex,789,667,1592,268,2
+Document AI,small-model,simple,2980,159,1443,4,1
+Document AI,large-model,simple,3752,749,1800,106,0
+Support Bot,large-model,complex,778,138,1455,85,1
+Support Bot,large-model,complex,3424,639,527,214,1
+Document AI,large-model,complex,1080,148,1666,121,0
+Document AI,small-model,complex,753,519,2299,132,0
+Document AI,small-model,simple,4776,736,2166,197,0
+Support Bot,large-model,simple,1324,112,575,19,1
+Support Bot,large-model,simple,4332,135,462,130,1
+Chatbot,large-model,complex,1199,200,466,12,2
+Chatbot,small-model,complex,1880,893,2606,81,3
+Document AI,large-model,complex,4396,185,2144,262,1
+Support Bot,small-model,complex,2173,615,2093,125,3
+Support Bot,large-model,simple,3227,322,2101,267,0
+Support Bot,small-model,simple,3656,437,2899,140,1
+Document AI,large-model,complex,3888,265,1852,2,2
+Chatbot,small-model,simple,4807,482,1644,8,2
+Document AI,large-model,complex,883,955,245,250,3
+Chatbot,large-model,complex,841,994,799,139,0
+Chatbot,large-model,simple,2487,475,919,124,3
+Document AI,small-model,complex,4559,570,2112,228,0
+Chatbot,large-model,complex,3609,889,1492,10,2
+Chatbot,small-model,simple,4582,741,800,212,3
+Support Bot,small-model,complex,3298,130,580,112,2
+Chatbot,large-model,complex,3740,474,317,8,2
+Document AI,large-model,simple,2488,110,2363,292,0
+Document AI,large-model,complex,3914,401,459,253,3
+Chatbot,small-model,simple,2349,195,1298,14,3
+Support Bot,large-model,complex,805,289,1703,240,2
+Support Bot,small-model,simple,4113,552,2552,242,2
+Chatbot,small-model,simple,3249,291,2254,149,0
+Chatbot,large-model,simple,1635,585,565,236,1
+Document AI,large-model,complex,705,365,1857,167,1
+Chatbot,large-model,simple,3950,523,2770,20,2
+Support Bot,large-model,simple,4311,227,1661,216,1
+Chatbot,large-model,simple,4122,337,2224,135,1
+Document AI,large-model,simple,4099,454,2676,129,1
+Document AI,small-model,simple,3051,211,990,294,1
+Document AI,small-model,complex,4808,927,946,246,2
+Document AI,small-model,complex,809,545,2614,189,1
+Document AI,large-model,complex,3208,442,512,44,1
+Chatbot,small-model,complex,2491,244,737,86,0
+Chatbot,small-model,complex,771,164,1120,44,2
+Chatbot,small-model,complex,4142,346,1277,145,3
+Chatbot,small-model,complex,4586,834,1690,51,3
+Document AI,small-model,simple,2322,589,2581,242,0
+Support Bot,large-model,complex,3773,924,997,294,0
+Chatbot,large-model,simple,4849,538,547,51,2
+Support Bot,small-model,simple,1020,205,472,266,3
+Chatbot,small-model,complex,1476,280,919,120,1
+Chatbot,small-model,simple,4222,283,1973,200,0
+Support Bot,large-model,simple,4051,325,2747,248,3
+Document AI,large-model,simple,4605,876,884,70,2
+Chatbot,small-model,simple,3273,889,2326,57,1
+Chatbot,large-model,complex,3052,188,821,39,2
+Chatbot,large-model,complex,3332,787,2239,289,0
+Support Bot,small-model,complex,4407,629,1146,18,3
+Document AI,large-model,complex,652,470,2605,220,3
+Support Bot,large-model,complex,3464,498,2865,244,3
+Support Bot,small-model,complex,3416,205,706,298,3
+Document AI,large-model,complex,3300,370,1782,283,1
+Support Bot,large-model,complex,2252,930,2823,74,1
+Document AI,small-model,complex,3110,602,443,110,2
+Chatbot,large-model,complex,4375,778,705,180,1
+Document AI,large-model,simple,1604,624,621,32,0
+Chatbot,small-model,complex,3036,948,2464,234,0
+Support Bot,small-model,simple,4699,131,2072,282,3
+Support Bot,small-model,simple,4354,492,1392,25,0
+Chatbot,large-model,simple,3994,139,529,279,2
+Support Bot,small-model,simple,2414,759,849,226,1
+Document AI,large-model,complex,3572,317,1664,57,1
+Chatbot,small-model,simple,1506,830,590,180,1
+Support Bot,large-model,complex,906,181,1719,232,0
+Chatbot,small-model,complex,666,944,580,287,1
+Document AI,small-model,simple,1008,819,941,64,3
+Document AI,small-model,complex,2161,300,2210,232,3
+Support Bot,small-model,simple,4164,546,1019,289,3
+Document AI,large-model,simple,3989,943,872,213,0
+Chatbot,small-model,complex,1180,527,2760,258,1
+Document AI,small-model,complex,3024,137,1971,18,0
+Chatbot,large-model,simple,2620,310,1411,175,1
+Chatbot,small-model,complex,4857,543,1129,229,2
+Document AI,large-model,complex,1863,426,1739,226,2
+Support Bot,small-model,complex,1831,860,1112,84,0
+Document AI,small-model,simple,2792,326,843,291,3
+Chatbot,small-model,simple,2038,147,626,246,0
+Chatbot,large-model,complex,3908,117,701,110,3
+Document AI,small-model,complex,1060,538,929,254,1
+Support Bot,small-model,complex,1599,906,1483,88,3
+Support Bot,small-model,complex,2403,807,2318,72,3
+Chatbot,large-model,complex,674,286,2725,30,1
+Chatbot,large-model,simple,2656,444,656,172,2
+Support Bot,small-model,complex,2730,323,2436,177,1
+Document AI,large-model,simple,4787,929,490,139,0
+Chatbot,small-model,complex,4660,587,1119,194,0
+Chatbot,small-model,simple,4420,976,2539,186,0
+Support Bot,small-model,complex,1997,948,2169,218,0
+Document AI,small-model,simple,4354,328,955,164,0
+Support Bot,small-model,complex,3671,489,1858,161,2
+Document AI,small-model,simple,2067,688,2034,13,2
+Document AI,small-model,simple,1651,287,1506,296,3
+Document AI,large-model,simple,868,957,1767,89,0
+Chatbot,large-model,simple,542,369,2069,42,1
+Support Bot,large-model,simple,2407,706,576,210,0
+Support Bot,large-model,simple,3990,409,1379,229,2
+Document AI,large-model,complex,3035,231,707,275,0
+Chatbot,large-model,simple,4673,650,1636,279,2
+Chatbot,large-model,complex,3373,171,2775,251,3
+Support Bot,small-model,complex,2324,892,758,208,3
+Chatbot,small-model,complex,1793,944,2507,140,3
+Chatbot,small-model,complex,3886,771,620,280,2
+Document AI,small-model,complex,3472,286,1752,34,0
+Chatbot,large-model,simple,4422,585,503,18,0
+Document AI,large-model,simple,1492,290,1141,57,1
+Support Bot,small-model,simple,2886,521,2789,112,2
+Chatbot,small-model,complex,2740,219,1501,5,1
+Support Bot,large-model,simple,1976,319,1289,182,3
+Support Bot,small-model,simple,3907,152,2355,13,0
+Chatbot,small-model,simple,889,833,2515,285,2
+Chatbot,small-model,simple,1499,550,2469,259,1
+Support Bot,small-model,simple,2355,511,2027,90,1
+Chatbot,large-model,complex,1158,742,1753,104,1
+Document AI,small-model,simple,3263,336,892,186,0
+Document AI,small-model,complex,4163,857,454,250,0
+Chatbot,large-model,complex,1981,837,1678,255,0
+Support Bot,large-model,complex,4231,819,2500,76,2
+Chatbot,small-model,complex,951,505,456,108,0
+Chatbot,large-model,complex,2975,707,2630,156,2
+Support Bot,small-model,simple,3722,521,641,82,1
+Support Bot,small-model,simple,2037,811,2081,77,1
+Document AI,large-model,simple,3593,346,2846,258,3
+Support Bot,small-model,complex,1382,171,1313,127,0
+Document AI,small-model,simple,4908,929,2637,282,1
+Support Bot,small-model,simple,4568,284,781,88,0
+Chatbot,small-model,complex,3066,105,1935,204,2
+Document AI,large-model,complex,3777,305,2845,16,1
+Document AI,large-model,complex,874,643,218,151,0
+Document AI,small-model,complex,4197,710,1324,254,1
+Chatbot,large-model,simple,3562,486,2854,188,1
+Chatbot,small-model,complex,3750,867,1580,32,0
+Chatbot,small-model,complex,612,798,1765,271,1
+Chatbot,small-model,simple,3697,175,2280,5,1
+Chatbot,small-model,simple,2878,276,2193,169,1
+Document AI,small-model,complex,2424,926,1747,181,1
+Chatbot,large-model,simple,639,898,1061,178,2
+Document AI,small-model,complex,1924,448,354,143,1
+Chatbot,large-model,complex,3449,354,1104,248,3
+Support Bot,large-model,simple,3668,936,1469,127,1
+Document AI,small-model,simple,1016,801,604,263,0
+Support Bot,small-model,complex,3116,407,1043,40,3
+Document AI,small-model,complex,1387,444,1982,255,2
+Support Bot,small-model,complex,3604,226,1764,143,3
+Chatbot,small-model,simple,549,386,1384,240,3
+Chatbot,large-model,complex,4451,865,946,228,3
+Chatbot,small-model,complex,4060,824,1925,198,0
+Document AI,small-model,complex,518,861,470,65,0
+Support Bot,large-model,complex,1973,695,969,11,0
+Chatbot,large-model,complex,4561,586,1915,108,2
+Support Bot,small-model,simple,3106,482,1710,26,0
+Support Bot,large-model,complex,951,505,371,151,0
+Chatbot,small-model,complex,4265,487,473,221,3
+Chatbot,large-model,complex,2938,624,2506,237,0
+Support Bot,large-model,complex,4810,656,1358,237,1
+Chatbot,small-model,simple,2049,738,1906,219,0
+Chatbot,large-model,simple,3974,725,1971,151,2
+Chatbot,large-model,simple,627,375,621,123,2
+Document AI,large-model,complex,3261,599,1644,144,1
+Support Bot,large-model,complex,4956,816,1409,189,2
+Support Bot,large-model,simple,1915,436,2611,255,2
+Document AI,large-model,simple,701,580,2625,68,3
+Support Bot,small-model,simple,2869,996,779,104,1
+Chatbot,small-model,complex,1017,372,1090,159,3
+Support Bot,large-model,complex,1841,157,921,90,3
+Chatbot,small-model,simple,2488,427,1080,256,0
+Document AI,small-model,simple,4045,830,1321,220,1
+Chatbot,small-model,simple,4302,208,2852,9,0
+Support Bot,large-model,complex,3775,378,2207,12,0
+Support Bot,small-model,complex,4154,785,2269,244,3
+Support Bot,large-model,complex,2934,427,1673,182,2
+Document AI,small-model,simple,707,875,582,284,1
+Document AI,large-model,simple,3133,414,2381,99,2
+Support Bot,large-model,complex,4617,573,1649,197,3
+Chatbot,small-model,simple,653,210,2750,226,3
+Document AI,small-model,complex,3866,798,1790,103,3
+Support Bot,large-model,simple,4814,880,1986,106,3
+Support Bot,small-model,simple,2018,328,343,58,3
+Document AI,small-model,simple,3100,596,2086,78,3
+Document AI,small-model,simple,2695,255,1902,75,2
+Document AI,large-model,complex,4998,572,1635,42,0
+Chatbot,large-model,simple,4054,800,423,181,2
+Chatbot,small-model,complex,2914,371,419,33,1
+Support Bot,small-model,complex,3349,986,378,71,2
+Document AI,small-model,complex,2242,101,1854,56,3
+Chatbot,large-model,simple,1806,857,632,105,2
+Document AI,large-model,complex,4349,821,464,200,0
+Support Bot,small-model,complex,4668,610,1153,101,1
+Chatbot,small-model,complex,4695,385,628,256,2
